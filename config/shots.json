@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "palette": {
+      "bgDark": "#0f1218",
+      "bgMid": "#1b212d",
+      "gold": "#f4b942",
+      "crimson": "#e85d56",
+      "cyan": "#7cc6fe",
+      "ivory": "#f4f1ea"
+    }
+  },
+  "shots": [
+    {
+      "id": "shot_01_cortisol_hook",
+      "diorama": "brain_cortisol",
+      "startNorm": 0.0,
+      "endNorm": 0.11,
+      "camera": {
+        "move": "push_in",
+        "posStart": [
+          0.0,
+          0.35,
+          5.4
+        ],
+        "posEnd": [
+          0.15,
+          0.25,
+          3.6
+        ],
+        "lookAt": [
+          0.0,
+          0.15,
+          0.0
+        ],
+        "fov": 42,
+        "driftAmp": 0.04,
+        "vibeAmp": 0.015
+      },
+      "sfx": [
+        {
+          "atNorm": 0.002,
+          "file": "whoosh_in.wav"
+        },
+        {
+          "atNorm": 0.045,
+          "file": "stress_pulse.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "STRESS RESPONSE",
+          "title": "Cortisol Rising",
+          "stat": "ADAPTABILITY ↓"
+        },
+        "es": {
+          "tag": "RESPUESTA AL ESTRÉS",
+          "title": "Cortisol en Aumento",
+          "stat": "ADAPTACIÓN ↓"
+        }
+      }
+    },
+    {
+      "id": "shot_02_replay_loop",
+      "diorama": "replay_loop",
+      "startNorm": 0.11,
+      "endNorm": 0.2,
+      "camera": {
+        "move": "orbit_push",
+        "posStart": [
+          -1.8,
+          0.8,
+          5.2
+        ],
+        "posEnd": [
+          1.4,
+          0.45,
+          3.9
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 44,
+        "driftAmp": 0.05,
+        "vibeAmp": 0.01
+      },
+      "sfx": [
+        {
+          "atNorm": 0.11,
+          "file": "whip_pan.wav"
+        },
+        {
+          "atNorm": 0.15,
+          "file": "pop_ui.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "MENTAL REPLAY",
+          "title": "Brain Reacts Live",
+          "stat": "LOOP ACTIVE"
+        },
+        "es": {
+          "tag": "REPETICIÓN MENTAL",
+          "title": "Reacción en Vivo",
+          "stat": "CICLO ACTIVO"
+        }
+      }
+    },
+    {
+      "id": "shot_03_sixty_studies",
+      "diorama": "telemetry_heart",
+      "startNorm": 0.2,
+      "endNorm": 0.34,
+      "camera": {
+        "move": "push_in",
+        "posStart": [
+          0.2,
+          0.3,
+          5.0
+        ],
+        "posEnd": [
+          0.0,
+          0.2,
+          3.4
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 40,
+        "driftAmp": 0.03,
+        "vibeAmp": 0.035
+      },
+      "sfx": [
+        {
+          "atNorm": 0.2,
+          "file": "whip_pan.wav"
+        },
+        {
+          "atNorm": 0.22,
+          "file": "heartbeat_thump.wav"
+        },
+        {
+          "atNorm": 0.27,
+          "file": "heartbeat_thump.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "META-ANALYSIS",
+          "title": "60 Studies",
+          "stat": "HR ↑ · BP ↑ · CORTISOL ↑"
+        },
+        "es": {
+          "tag": "META-ANÁLISIS",
+          "title": "60 Estudios",
+          "stat": "PULSO ↑ · PRESIÓN ↑ · CORTISOL ↑"
+        }
+      }
+    },
+    {
+      "id": "shot_04_prefrontal_synapses",
+      "diorama": "synapse_erosion",
+      "startNorm": 0.34,
+      "endNorm": 0.49,
+      "camera": {
+        "move": "macro_dolly",
+        "posStart": [
+          0.8,
+          0.4,
+          4.9
+        ],
+        "posEnd": [
+          -0.3,
+          0.1,
+          2.7
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 38,
+        "driftAmp": 0.04,
+        "vibeAmp": 0.025
+      },
+      "sfx": [
+        {
+          "atNorm": 0.34,
+          "file": "whoosh_in.wav"
+        },
+        {
+          "atNorm": 0.41,
+          "file": "synapse_snap.wav"
+        },
+        {
+          "atNorm": 0.45,
+          "file": "synapse_snap.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "PREFRONTAL CORTEX",
+          "title": "Synaptic Wear",
+          "stat": "PLANNING · FOCUS · LEARNING"
+        },
+        "es": {
+          "tag": "CORTEZA PREFRONTAL",
+          "title": "Desgaste Sináptico",
+          "stat": "PLAN · ENFOQUE · APRENDIZAJE"
+        }
+      }
+    },
+    {
+      "id": "shot_05_attention_shift",
+      "diorama": "attention_rings",
+      "startNorm": 0.49,
+      "endNorm": 0.57,
+      "camera": {
+        "move": "tilt_push",
+        "posStart": [
+          0.0,
+          -0.4,
+          5.1
+        ],
+        "posEnd": [
+          0.0,
+          0.35,
+          3.8
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 42,
+        "driftAmp": 0.04,
+        "vibeAmp": 0.02
+      },
+      "sfx": [
+        {
+          "atNorm": 0.49,
+          "file": "whip_pan.wav"
+        },
+        {
+          "atNorm": 0.52,
+          "file": "pop_ui.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "1 MONTH OF STRESS",
+          "title": "Rigid Attention",
+          "stat": "TASK SWITCHING ↓"
+        },
+        "es": {
+          "tag": "1 MES DE ESTRÉS",
+          "title": "Atención Rígida",
+          "stat": "CAMBIO DE ENFOQUE ↓"
+        }
+      }
+    },
+    {
+      "id": "shot_06_threat_corridor",
+      "diorama": "threat_corridor",
+      "startNorm": 0.57,
+      "endNorm": 0.69,
+      "camera": {
+        "move": "dolly_tension",
+        "posStart": [
+          0.0,
+          0.45,
+          5.8
+        ],
+        "posEnd": [
+          0.0,
+          0.35,
+          3.2
+        ],
+        "lookAt": [
+          0.0,
+          0.25,
+          -1.0
+        ],
+        "fov": 46,
+        "driftAmp": 0.05,
+        "vibeAmp": 0.03
+      },
+      "sfx": [
+        {
+          "atNorm": 0.57,
+          "file": "stress_pulse.wav"
+        },
+        {
+          "atNorm": 0.63,
+          "file": "pop_ui.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "HIGH ALERT BIAS",
+          "title": "Small → Huge",
+          "stat": "SOLUTIONS HIDDEN"
+        },
+        "es": {
+          "tag": "SESGO DE ALERTA",
+          "title": "Pequeño → Enorme",
+          "stat": "SOLUCIONES OCULTAS"
+        }
+      }
+    },
+    {
+      "id": "shot_07_naming_calm",
+      "diorama": "amygdala_calm",
+      "startNorm": 0.69,
+      "endNorm": 0.78,
+      "camera": {
+        "move": "slow_pull_out",
+        "posStart": [
+          0.0,
+          0.2,
+          3.3
+        ],
+        "posEnd": [
+          0.0,
+          0.25,
+          4.7
+        ],
+        "lookAt": [
+          0.0,
+          0.15,
+          0.0
+        ],
+        "fov": 40,
+        "driftAmp": 0.015,
+        "vibeAmp": 0.0
+      },
+      "sfx": [
+        {
+          "atNorm": 0.69,
+          "file": "calm_resolve.wav"
+        },
+        {
+          "atNorm": 0.72,
+          "file": "neural_chime.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "AFFECT LABELING",
+          "title": "“I feel stressed”",
+          "stat": "ALARM CENTER QUIETS"
+        },
+        "es": {
+          "tag": "NOMBRAR LA EMOCIÓN",
+          "title": "“Me siento estresado”",
+          "stat": "LA ALARMA SE CALMA"
+        }
+      }
+    },
+    {
+      "id": "shot_08_loop_vs_bridge",
+      "diorama": "loop_vs_bridge",
+      "startNorm": 0.78,
+      "endNorm": 0.87,
+      "camera": {
+        "move": "truck_right",
+        "posStart": [
+          -1.4,
+          0.6,
+          4.9
+        ],
+        "posEnd": [
+          1.4,
+          0.6,
+          4.4
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 42,
+        "driftAmp": 0.025,
+        "vibeAmp": 0.0
+      },
+      "sfx": [
+        {
+          "atNorm": 0.78,
+          "file": "whip_pan.wav"
+        },
+        {
+          "atNorm": 0.825,
+          "file": "neural_chime.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "CONVERSATION DIRECTION",
+          "title": "Loop vs. Plan",
+          "stat": "NEW VIEW · NEXT STEP"
+        },
+        "es": {
+          "tag": "RUMBO DE LA CHARLA",
+          "title": "Ciclo vs. Plan",
+          "stat": "NUEVA VISIÓN · PASO"
+        }
+      }
+    },
+    {
+      "id": "shot_09_recovery_month",
+      "diorama": "brain_recovery",
+      "startNorm": 0.87,
+      "endNorm": 0.935,
+      "camera": {
+        "move": "push_in",
+        "posStart": [
+          0.0,
+          0.35,
+          5.4
+        ],
+        "posEnd": [
+          0.0,
+          0.25,
+          4.2
+        ],
+        "lookAt": [
+          0.0,
+          0.15,
+          0.0
+        ],
+        "fov": 40,
+        "driftAmp": 0.02,
+        "vibeAmp": 0.0
+      },
+      "sfx": [
+        {
+          "atNorm": 0.87,
+          "file": "whoosh_in.wav"
+        },
+        {
+          "atNorm": 0.9,
+          "file": "calm_resolve.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "REVERSIBLE",
+          "title": "1 Calmer Month",
+          "stat": "FULL RECOVERY"
+        },
+        "es": {
+          "tag": "REVERSIBLE",
+          "title": "1 Mes de Calma",
+          "stat": "RECUPERACIÓN TOTAL"
+        }
+      }
+    },
+    {
+      "id": "shot_10_reframe_prism",
+      "diorama": "reframe_prism",
+      "startNorm": 0.935,
+      "endNorm": 1.0,
+      "camera": {
+        "move": "hero_orbit",
+        "posStart": [
+          -0.8,
+          0.3,
+          4.5
+        ],
+        "posEnd": [
+          0.7,
+          0.4,
+          5.2
+        ],
+        "lookAt": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "fov": 40,
+        "driftAmp": 0.02,
+        "vibeAmp": 0.0
+      },
+      "sfx": [
+        {
+          "atNorm": 0.935,
+          "file": "neural_chime.wav"
+        },
+        {
+          "atNorm": 0.975,
+          "file": "pop_ui.wav"
+        }
+      ],
+      "hud": {
+        "en": {
+          "tag": "THE REFRAME",
+          "title": "“How else could I look at this?”",
+          "stat": "SHARE & FOLLOW"
+        },
+        "es": {
+          "tag": "EL REENCUADRE",
+          "title": "“¿De qué otra forma podría ver esto?”",
+          "stat": "COMPARTE Y SIGUE"
+        }
+      }
+    }
+  ]
+}
